@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+dev.log
+server.log
+db
+prisma
+skills
+download
+agent-ctx
+*.db
